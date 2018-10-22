@@ -2,3 +2,5 @@
 
 # Solution:
 [View in Repository](https://github.com/sweIhm-ws2018-19/skillproject-fr-15/tree/master/UML/Aufgabe_4)
+
+Es wurde zusätzlich die Klasse GeldBetrag erstell, damit der Code kompilierbar ist.
