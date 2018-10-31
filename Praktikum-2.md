@@ -1,1 +1,8 @@
 # UML Anwendungsfall-, Aktivitäts- und Sequenzdiagramme
+
+Aufgabe 3 Lösung:
+![](https://user-images.githubusercontent.com/7760206/47613247-e6114180-da8b-11e8-926a-403f6bcf6d7b.png)
+
+Aufgabe 4 Lösung:
+
+![](https://user-images.githubusercontent.com/7760206/47613282-810a1b80-da8c-11e8-9c15-3571937cd2c4.png)
