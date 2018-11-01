@@ -8,3 +8,4 @@
 ![](https://user-images.githubusercontent.com/7760206/47613282-810a1b80-da8c-11e8-9c15-3571937cd2c4.png)
 
 ## Aufgabe 9 Lösung:
+![](https://user-images.githubusercontent.com/31901828/47565650-81d66c80-d929-11e8-8e18-c59911564f1d.png)
