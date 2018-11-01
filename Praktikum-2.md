@@ -1,5 +1,8 @@
 # UML Anwendungsfall-, Aktivitäts- und Sequenzdiagramme
 
+## Aufgabe 1 Lösung:
+![](https://github.com/sweIhm-ws2018-19/skillproject-fr-15/blob/master/UML/Praktikum_2/Aufgabe_1.png)
+
 ## Aufgabe 3 Lösung:
 ![](https://user-images.githubusercontent.com/7760206/47613247-e6114180-da8b-11e8-926a-403f6bcf6d7b.png)
 
