@@ -6,6 +6,9 @@
 ## Aufgabe 4 Lösung:
 ![](https://user-images.githubusercontent.com/7760206/47613282-810a1b80-da8c-11e8-9c15-3571937cd2c4.png)
 
+## Aufgabe 6 Lösung:
+![](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-15/master/UML/Praktikum_2/Aufgabe_6.png)
+
 ## Aufgabe 8 Lösung:
 ![](https://user-images.githubusercontent.com/31901828/47658381-33c4a180-db93-11e8-83c8-8033735498e0.png)
 
