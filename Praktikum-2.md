@@ -13,6 +13,7 @@
 ![](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-15/master/UML/Praktikum_2/Aufgabe_6.png)
 
 ## Aufgabe 7 Lösung:
+![](https://raw.githubusercontent.com/sweIhm-ws2018-19/skillproject-fr-15/master/UML/Praktikum_2/Aufgabe_7.png)
 
 ## Aufgabe 8 Lösung:
 ![](https://user-images.githubusercontent.com/31901828/47863837-8226aa00-ddf8-11e8-84f5-cab1c7923a05.png)
