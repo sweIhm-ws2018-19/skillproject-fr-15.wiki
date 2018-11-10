@@ -1,6 +1,6 @@
 # [Home](https://github.com/sweIhm-ws2018-19/skillproject-fr-15/wiki)
 
-# Alexa´s Escape
+# Alexa's Escape
 * [Systemidee](https://github.com/sweIhm-ws2018-19/skillproject-fr-15/wiki/Systemidee)
 * [Statischer Prototyp](https://getstoryline.com/shared/projects/1b0fbb232d84bfd5030f09b196aa4c99fc22414f)
 
