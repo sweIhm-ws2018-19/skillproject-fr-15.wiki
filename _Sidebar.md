@@ -4,6 +4,7 @@
 * [Systemidee](https://github.com/sweIhm-ws2018-19/skillproject-fr-15/wiki/Systemidee)
 * [Statischer Prototyp](https://app.invocable.com/shared/projects/1b0fbb232d84bfd5030f09b196aa4c99fc22414f)
 * [Sprint 0](https://github.com/sweIhm-ws2018-19/skillproject-fr-15/wiki/Sprint-0)
+* [Sprint 1](https://github.com/sweIhm-ws2018-19/skillproject-fr-15/wiki/Sprint-1)
 
 # Praktikum
 * [UML-Diagrams](https://github.com/sweIhm-ws2018-19/skillproject-fr-15/wiki/Praktikum-1)
