@@ -1,1 +1,1 @@
-Sprint 1
+[Sprint 1 Milestone](https://github.com/sweIhm-ws2018-19/skillproject-fr-15/milestone/1)
