@@ -3,7 +3,7 @@
 ## Anwendungsfalldiagramm
 ![Anwendungsfalldiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-15/blob/master/UML/Sprint_0/Anwendungsfalldiagramm_Alexas_Escape.png)
 
-## Fachklassndiagramm
+## Fachklassendiagramm
 ![Fachklassendiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-15/blob/master/UML/Sprint_0/Fachklassendiagramm_Alexas_Escape.png)
 
 ## Anwendungsfallbeschreibungen
