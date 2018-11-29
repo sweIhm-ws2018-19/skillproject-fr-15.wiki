@@ -1,5 +1,5 @@
 ### Sprint Ziel
-Ziel des ersten Sprints ist es das Spiel mit den grundlegensten Funktionen zu implementieren.
+Ziel des ersten Sprints ist es die grundlegensten Funktionen des Spiels zu implementieren.
 
 [Sprint 1 Milestone mit User Stories](https://github.com/sweIhm-ws2018-19/skillproject-fr-15/milestone/1)
 
