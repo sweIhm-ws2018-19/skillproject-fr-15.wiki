@@ -1,4 +1,3 @@
-# This is Sprint 2 (The awesome one)
 ## Sprintziel
 Ziel des zweiten Sprints ist es das Spiel grundlegend zu implementieren.
 
