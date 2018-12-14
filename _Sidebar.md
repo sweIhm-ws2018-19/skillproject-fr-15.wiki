@@ -6,6 +6,7 @@
 * [Sprint 0](https://github.com/sweIhm-ws2018-19/skillproject-fr-15/wiki/Sprint-0)
 * [Sprint 1](https://github.com/sweIhm-ws2018-19/skillproject-fr-15/wiki/Sprint-1)
 * [Sprint 2](https://github.com/sweIhm-ws2018-19/skillproject-fr-15/wiki/Sprint-2)
+* [Sprint 3](https://github.com/sweIhm-ws2018-19/skillproject-fr-15/wiki/Sprint-3)
 
 # Praktikum
 * [UML-Diagrams](https://github.com/sweIhm-ws2018-19/skillproject-fr-15/wiki/Praktikum-1)
